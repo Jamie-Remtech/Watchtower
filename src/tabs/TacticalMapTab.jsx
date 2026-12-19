@@ -17,7 +17,9 @@ import { getOrgId, cachedOrgId } from '../lib/org';
 import { memberLink } from '../lib/link';
 import { logEvent } from '../lib/eventLog';
 import { distanceM, parseMapFile, toGeoJSON } from '../lib/geo';
-import { RadioTower } from 'lucide-react';
+import { RadioTower, Car } from 'lucide-react';
+import { useFleet, HEALTH_COLOR } from '../hooks/useFleet';
+import { FleetList, FleetCard } from '../components/FleetPanel';
 import { useI18n } from '../i18n/index.jsx';
 
 // ============================================
@@ -34,9 +36,9 @@ const tOr = (t, key, fallback) => { const v = t(key); return v === key ? fallbac
 
 // Layer visibility, remembered per viewer on this device
 const LAYERS_KEY = 'wt-tac-layers';
-const BASE_LAYERS = ['crew', 'devices', 'patients', 'markers', 'zones', 'routes'];
+const BASE_LAYERS = ['crew', 'devices', 'vehicles', 'patients', 'markers', 'zones', 'routes'];
 function loadLayers() {
-  const d = { crew: true, devices: true, patients: true, markers: true, zones: true, routes: true, ov: {} };
+  const d = { crew: true, devices: true, vehicles: true, patients: true, markers: true, zones: true, routes: true, ov: {} };
   try {
     const s = JSON.parse(localStorage.getItem(LAYERS_KEY) || 'null');
     if (s && typeof s === 'object') return { ...d, ...s, ov: { ...(s.ov ?? {}) } };
@@ -64,6 +66,10 @@ export const TacticalMapTab = () => {
   const { patients, counts: triageCounts } = usePatients();
   const { shapes, error: shapesError, createShape, createShapes, updateShape, removeShape } = useMapShapes();
   const { config: mapConfig, loaded: configLoaded, markerKinds, shapeCategories } = useMapConfig();
+  const fleet = useFleet();
+  const [fleetOpen, setFleetOpen] = useState(false);
+  const [selectedVin, setSelectedVin] = useState(null);
+  const [placingVin, setPlacingVin] = useState(null);
   const [myPos, setMyPos] = useState(null);
   const [zeroKey, setZeroKey] = useState(0);
   const [locating, setLocating] = useState(false);
@@ -221,6 +227,22 @@ export const TacticalMapTab = () => {
       color: TRIAGE_META[p.triage]?.dot,
     }));
 
+  // Vehicles shared by Aristauto, where this company placed them, coloured by live health
+  const selectedVehicle = fleet.vehicles.find(v => v.vin_short === selectedVin) ?? null;
+  const placedVehicles = fleet.vehicles.filter(v => v.place);
+  const fleetCounts = fleet.vehicles.reduce((a, v) => { a[v.health] = (a[v.health] ?? 0) + 1; return a; }, {});
+  const worstHealth = ['fault', 'watch', 'unknown', 'ok'].find(h => fleetCounts[h]);
+  const vehicleMarkers = placedVehicles.map(v => ({
+    id: `veh-${v.vin_short}`,
+    name: `${v.unit} · ${t(`fleet.health.${v.health}`)}`,
+    type: 'vehicle',
+    status: v.health,
+    position: { lat: v.place.lat, lng: v.place.lng },
+    icon: '🚗',
+    color: HEALTH_COLOR[v.health] ?? HEALTH_COLOR.unknown,
+    onSelect: () => { setSelectedVin(v.vin_short); setPlacingVin(null); },
+  }));
+
   const mapDevices = [
     ...(layers.devices ? placed.map(d => ({
       id: d.id,
@@ -230,6 +252,7 @@ export const TacticalMapTab = () => {
       position: { lat: d.lat, lng: d.lng },
       icon: KIND_ICON[d.kind] ?? '📍',
     })) : []),
+    ...(layers.vehicles ? vehicleMarkers : []),
     ...(layers.crew ? [...teamMarkers, ...staleCrew] : []),
     ...(layers.patients ? patientMarkers : []),
     ...(myPos ? [{ id: 'me', name: t('tac.myPosition'), type: 'person', status: 'here', position: myPos, icon: '📍' }] : []),
@@ -483,6 +506,30 @@ export const TacticalMapTab = () => {
     );
   };
 
+  // ---------- vehicles ----------
+  const focusVehicle = (v) => {
+    if (!v?.place) return;
+    const camNext = { lat: v.place.lat, lng: v.place.lng, zoom: 15 };
+    setViewCam(camNext);
+    viewCamRef.current = camNext;
+    setActiveViewId(null);
+    setZeroKey(k => k + 1);
+  };
+  const selectVehicle = (vin) => {
+    setSelectedVin(vin);
+    setPlacingVin(null);
+    focusVehicle(fleet.vehicles.find(v => v.vin_short === vin));
+  };
+  const placeAt = async (vin, pos) => {
+    const v = fleet.vehicles.find(x => x.vin_short === vin);
+    await fleet.placeVehicle(vin, { lat: pos.lat, lng: pos.lng, unit: v?.place?.unit || v?.unit });
+  };
+  const onPlaceClick = (pos) => {
+    const vin = placingVin;
+    setPlacingVin(null);
+    if (vin) placeAt(vin, pos).catch(e => setShapeError(e.message));
+  };
+
   return (
     <div className="h-full flex flex-col gap-2 min-h-0">
       <div className="flex items-center justify-between flex-shrink-0 flex-wrap gap-2">
@@ -526,6 +573,20 @@ export const TacticalMapTab = () => {
             >
               <PenTool className="w-3.5 h-3.5" />
               {t('map.draw')}
+            </button>
+          )}
+          {(fleet.vehicles.length > 0 || fleet.canPlace) && (
+            <button
+              onClick={() => setFleetOpen(o => !o)}
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border ${
+                fleetOpen ? 'bg-emerald-500/20 border-emerald-500/40 text-emerald-300' : 'bg-slate-800 border-slate-700 text-slate-300 hover:bg-slate-700'
+              }`}
+              title={t('fleet.buttonTitle')}
+            >
+              <Car className="w-3.5 h-3.5" />
+              {t('fleet.button')}
+              {worstHealth && <span className="w-2 h-2 rounded-full inline-block" style={{ background: HEALTH_COLOR[worstHealth] }} />}
+              {fleet.vehicles.length > 0 && <span className="text-[10px] text-slate-400">{fleet.vehicles.length}</span>}
             </button>
           )}
           <button
@@ -716,6 +777,11 @@ export const TacticalMapTab = () => {
         </div>
       )}
 
+      {/* Vehicles shared by Aristauto, with live health */}
+      {fleetOpen && (
+        <FleetList fleet={fleet} selectedVin={selectedVin} onSelect={selectVehicle} onClose={() => setFleetOpen(false)} />
+      )}
+
       {/* Layers: what this viewer sees (remembered on this device) */}
       {layersOpen && (
         <div className="bg-slate-900 border border-slate-800 rounded-xl p-3 flex-shrink-0 space-y-2">
@@ -841,7 +907,7 @@ export const TacticalMapTab = () => {
           onMarkerEdit={(id, patch) => updateMarker(id, patch).catch(() => {})}
           onMarkerDelete={(id) => removeMarker(id).catch(() => {})}
           onCameraChanged={(cam) => { if (cam?.center) cameraRef.current = cam; }}
-          onMapClick={draft ? onDrawClick : undefined}
+          onMapClick={draft ? onDrawClick : placingVin ? onPlaceClick : undefined}
           draft={draft}
           shapes={mapShapes}
           shapeCategories={shapeCategories}
@@ -907,6 +973,25 @@ export const TacticalMapTab = () => {
         )}
         {!draft && !editingShapeId && shapeError && (
           <p className="absolute top-2 left-1/2 -translate-x-1/2 text-[10px] text-red-300 bg-slate-900/90 border border-red-500/40 rounded-lg px-2 py-1">{shapeError}</p>
+        )}
+        {/* Vehicle detail card */}
+        {selectedVehicle && !draft && !editingShapeId && (
+          <FleetCard
+            key={selectedVehicle.vin_short}
+            vehicle={selectedVehicle}
+            fleet={fleet}
+            agoText={agoText}
+            placing={placingVin === selectedVehicle.vin_short}
+            onPlace={() => setPlacingVin(p => (p === selectedVehicle.vin_short ? null : selectedVehicle.vin_short))}
+            onPlaceHere={() => placeAt(selectedVehicle.vin_short, cameraRef.current?.center ?? center)}
+            onFocus={() => focusVehicle(selectedVehicle)}
+            onClose={() => { setSelectedVin(null); setPlacingVin(null); }}
+          />
+        )}
+        {placingVin && !draft && (
+          <div className="absolute top-2 left-2 max-w-[50%] bg-slate-900/95 border border-emerald-500/50 rounded-lg px-2.5 py-1.5 text-[11px] text-emerald-200 shadow-xl pointer-events-none">
+            {t('fleet.placeHint')}
+          </div>
         )}
         {/* Credit for company overlays */}
         {visibleOverlays.some(o => o.attribution) && (

@@ -539,7 +539,12 @@ const TacticalMap = ({
             key={device.id}
             position={device.position}
             onClick={() => {
-              if (device.type === 'drone' || device.type === 'camera') {
+              if (device.onSelect) {
+                // the parent shows its own card (e.g. a shared vehicle)
+                setSelectedShape(null);
+                setSelectedMarker(null);
+                device.onSelect();
+              } else if (device.type === 'drone' || device.type === 'camera') {
                 setActiveFeed(device);
               } else {
                 setSelectedShape(null);
@@ -560,7 +565,7 @@ const TacticalMap = ({
                 justifyContent: 'center',
                 animation: device.type === 'drone' ? 'pulse 2s ease-in-out infinite' : 'none'
               }}
-              title={t('tac.clickToViewFeed', { name: device.name })}
+              title={device.onSelect ? device.name : t('tac.clickToViewFeed', { name: device.name })}
             >
               <span style={{ fontSize: device.type === 'drone' ? '20px' : '16px' }}>
                 {device.icon}
