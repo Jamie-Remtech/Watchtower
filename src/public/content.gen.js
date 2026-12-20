@@ -85,6 +85,11 @@ export default {
      "🛰️",
      "Dispositivos e transmissões ao vivo",
      "Drones, câmeras e sensores cadastrados em um só lugar com seu status em tempo real. A ingestão de vídeo é o próximo passo do roteiro."
+    ],
+    [
+     "🚗",
+     "Saúde do veículo vindo da oficina",
+     "Os veículos que a Aristauto, a plataforma de oficinas da Remtech, opta por compartilhar aparecem no mapa tático em verde, laranja ou vermelho com base na última varredura SageSync: códigos de falha, luz de checar motor, bateria, odômetro e quando foram verificados pela última vez — atualizado a cada minuto."
     ]
    ]
   },
@@ -269,6 +274,16 @@ export default {
       "Configurações → Integrações: conecte seu SMS, e-mail, Teams, Slack, Telegram, PagerDuty, gateway de rádio / despacho ou qualquer webhook — e escolha o que cada um envia",
       "Configurações → Mapa: seus tipos de marcador, categorias de zona e camadas de mapa (WMS / tiles)"
      ]
+    ],
+    [
+     "🚗",
+     "Veículos da Aristauto",
+     "Toque em Veículos no mapa tático. Cada veículo compartilhado mostra sua cor de saúde — verde OK, laranja atenção, vermelho falha, cinza desconhecido. Toque em um para ver o cartão: códigos de falha, luz de checar motor, computadores que responderam, odômetro, bateria de 12 V e sua última varredura.",
+     [
+      "Mapa tático → Veículos → toque em um veículo",
+      "Camadas → Veículos exibe ou oculta eles",
+      "Administradores da empresa: toque em Colocar no mapa e indique onde o veículo está"
+     ]
     ]
    ]
   }
@@ -358,6 +373,11 @@ export default {
      "🛰️",
      "Geräte und Live-Feeds",
      "Drohnen, Kameras und Sensoren an einem Ort registriert, mit ihrem Live-Status. Die Videoeinspeisung ist der nächste Schritt auf der Roadmap."
+    ],
+    [
+     "🚗",
+     "Fahrzeugzustand aus der Werkstatt",
+     "Fahrzeuge, die Aristauto, die Werkstattplattform von Remtech, zum Teilen freigibt, erscheinen auf der taktischen Karte grün, orange oder rot – basierend auf ihrem letzten SageSync-Scan: Fehlercodes, Motorkontrollleuchte, Batterie, Kilometerstand und Zeitpunkt des letzten Scans – jede Minute erneut geprüft."
     ]
    ]
   },
@@ -542,6 +562,16 @@ export default {
       "Einstellungen → Integrationen: verbinde SMS, E-Mail, Teams, Slack, Telegram, PagerDuty, Funk-/Leitstellen-Gateway oder einen beliebigen Webhook – und lege fest, was jeder davon sendet",
       "Einstellungen → Karte: deine Markierungstypen, Zonenkategorien und Kartenebenen (WMS/Kacheln)"
      ]
+    ],
+    [
+     "🚗",
+     "Fahrzeuge von Aristauto",
+     "Tippe auf Fahrzeuge auf der taktischen Karte. Jedes geteilte Fahrzeug zeigt seine Zustandsfarbe – grün OK, orange beobachten, rot Fehler, grau unbekannt. Tippe auf eines für die Karte: Fehlercodes, Motorkontrollleuchte, antwortende Steuergeräte, Kilometerstand, 12-V-Batterie und letzter Scan.",
+     [
+      "Taktische Karte → Fahrzeuge → Fahrzeug antippen",
+      "Ebenen → Fahrzeuge zeigt oder blendet sie aus",
+      "Firmenadministratoren: Auf der Karte platzieren, dann antippen, wo das Fahrzeug steht"
+     ]
     ]
    ]
   }
@@ -631,6 +661,11 @@ export default {
      "🛰️",
      "Dispositivi e feed in diretta",
      "Droni, telecamere e sensori registrati in un unico posto con il loro stato in tempo reale. L'acquisizione video è il prossimo passo nella roadmap."
+    ],
+    [
+     "🚗",
+     "Stato dei veicoli dall'officina",
+     "I veicoli che Aristauto, la piattaforma per officine di Remtech, sceglie di condividere appaiono sulla mappa tattica in verde, arancione o rosso in base all'ultima scansione SageSync: codici di errore, spia motore, batteria, contachilometri e data dell'ultima scansione — verificati di nuovo ogni minuto."
     ]
    ]
   },
@@ -815,6 +850,16 @@ export default {
       "Impostazioni → Integrazioni: collega i tuoi SMS, email, Teams, Slack, Telegram, PagerDuty, gateway radio / centrale o qualsiasi webhook — e scegli cosa invia ciascuno",
       "Impostazioni → Mappa: i tuoi tipi di marcatore, categorie di zona e livelli mappa (WMS / tile)"
      ]
+    ],
+    [
+     "🚗",
+     "Veicoli da Aristauto",
+     "Tocca Veicoli sulla mappa tattica. Ogni veicolo condiviso mostra il colore del suo stato — verde OK, arancione da monitorare, rosso guasto, grigio sconosciuto. Tocca un veicolo per la sua scheda: codici di errore, spia motore, centraline che hanno risposto, contachilometri, batteria 12 V e ultima scansione.",
+     [
+      "Mappa tattica → Veicoli → tocca un veicolo",
+      "Livelli → Veicoli li mostra o nasconde",
+      "Amministratori aziendali: Posiziona sulla mappa, poi tocca dove si trova il veicolo"
+     ]
     ]
    ]
   }
@@ -904,6 +949,11 @@ export default {
      "🛰️",
      "Пристрої та прямі трансляції",
      "Дрони, камери та датчики, зареєстровані в одному місці з їхнім статусом у реальному часі. Прийом відео — наступний крок у плані розвитку."
+    ],
+    [
+     "🚗",
+     "Технічний стан автомобіля з СТО",
+     "Автомобілі, якими ділиться Aristauto, платформа автосервісу Remtech, відображаються на тактичній карті зеленим, оранжевим або червоним кольором за останнім скануванням SageSync: коди несправностей, індикатор перевірки двигуна, акумулятор, одометр і час останнього сканування — оновлюється щохвилини."
     ]
    ]
   },
@@ -1088,6 +1138,16 @@ export default {
       "Налаштування → Інтеграції: підключи SMS, email, Teams, Slack, Telegram, PagerDuty, радіо- чи диспетчерський шлюз або будь-який webhook — і вибери, що надсилати через кожен",
       "Налаштування → Карта: твої типи маркерів, категорії зон і шари карти (WMS / тайли)"
      ]
+    ],
+    [
+     "🚗",
+     "Автомобілі від Aristauto",
+     "Натисни «Транспорт» на тактичній карті. Кожен автомобіль, яким поділилися, показує колір стану — зелений ОК, оранжевий увага, червоний несправність, сірий невідомо. Натисни на автомобіль, щоб побачити картку: коди несправностей, індикатор перевірки двигуна, блоки керування, що відповіли, одометр, акумулятор 12 В і час останнього сканування.",
+     [
+      "Тактична карта → Транспорт → натисни на автомобіль",
+      "Шари → Транспорт показує або приховує їх",
+      "Адміністратори компанії: «Розмістити на карті», потім натисни місце, де стоїть автомобіль"
+     ]
     ]
    ]
   }
@@ -1177,6 +1237,11 @@ export default {
      "🛰️",
      "Urządzenia i transmisje na żywo",
      "Drony, kamery i czujniki zarejestrowane w jednym miejscu wraz z ich bieżącym statusem. Transmisja wideo to kolejny krok na mapie rozwoju."
+    ],
+    [
+     "🚗",
+     "Stan techniczny pojazdu z warsztatu",
+     "Pojazdy, które Aristauto, platforma warsztatowa Remtech, udostępnia, pojawiają się na mapie taktycznej w kolorze zielonym, pomarańczowym lub czerwonym na podstawie ostatniego skanu SageSync: kody usterek, kontrolka silnika, akumulator, przebieg i czas ostatniego skanowania — sprawdzane ponownie co minutę."
     ]
    ]
   },
@@ -1361,6 +1426,16 @@ export default {
       "Ustawienia → Integracje: połącz SMS, e-mail, Teams, Slack, Telegram, PagerDuty, bramkę radiową / dyspozytorską lub dowolny webhook — i wybierz, co każda z nich wysyła",
       "Ustawienia → Mapa: typy znaczników, kategorie stref i warstwy mapy (WMS / kafelki)"
      ]
+    ],
+    [
+     "🚗",
+     "Pojazdy z Aristauto",
+     "Dotknij Pojazdy na mapie taktycznej. Każdy udostępniony pojazd pokazuje kolor stanu — zielony OK, pomarańczowy uwaga, czerwony usterka, szary nieznany. Dotknij pojazd, aby zobaczyć jego kartę: kody usterek, kontrolkę silnika, komputery, które odpowiedziały, przebieg, akumulator 12 V i czas ostatniego skanu.",
+     [
+      "Mapa taktyczna → Pojazdy → dotknij pojazdu",
+      "Warstwy → Pojazdy pokazuje lub ukrywa je",
+      "Administratorzy firmy: dotknij Umieść na mapie, a następnie wskaż, gdzie stoi pojazd"
+     ]
     ]
    ]
   }
@@ -1450,6 +1525,11 @@ export default {
      "🛰️",
      "Cihazlar ve canlı yayınlar",
      "Drone'lar, kameralar ve sensörler canlı durumlarıyla birlikte tek bir yerde kayıtlı. Video alımı yol haritasındaki bir sonraki adım."
+    ],
+    [
+     "🚗",
+     "Yetkili serviste araç sağlık durumu",
+     "Remtech'in yetkili servis platformu Aristauto'nun paylaşmayı tercih ettiği araçlar, taktik haritada en son SageSync taramasına göre yeşil, turuncu veya kırmızı renkte görünür: arıza kodları, motor arıza lambası, akü, kilometre sayacı ve son tarama zamanı — her dakika yeniden kontrol edilir."
     ]
    ]
   },
@@ -1634,6 +1714,16 @@ export default {
       "Ayarlar → Entegrasyonlar: SMS, e-posta, Teams, Slack, Telegram, PagerDuty, telsiz / sevk ağ geçidini veya herhangi bir webhook'u bağla — ve her birinin neyi göndereceğini seç",
       "Ayarlar → Harita: işaret türlerin, bölge kategorilerin ve harita katmanların (WMS / karo)"
      ]
+    ],
+    [
+     "🚗",
+     "Aristauto'dan araçlar",
+     "Taktik haritada Araçlar'a dokun. Her paylaşılan araç sağlık rengini gösterir — yeşil tamam, turuncu dikkat, kırmızı arıza, gri bilinmiyor. Kartı için birine dokun: arıza kodları, motor arıza lambası, yanıt veren bilgisayarlar, kilometre sayacı, 12 V akü ve son taraması.",
+     [
+      "Taktik harita → Araçlar → bir araca dokun",
+      "Katmanlar → Araçlar onları gösterir veya gizler",
+      "Şirket yöneticileri: Haritaya Yerleştir'e dokun, ardından aracın bulunduğu yere dokun"
+     ]
     ]
    ]
   }
@@ -1723,6 +1813,11 @@ export default {
      "🛰️",
      "الأجهزة والبث المباشر",
      "الطائرات المسيّرة والكاميرات والمستشعرات مسجّلة في مكان واحد مع حالتها الحية. استيعاب الفيديو هو الخطوة التالية في خطة التطوير."
+    ],
+    [
+     "🚗",
+     "حالة المركبة من الورشة",
+     "المركبات التي تختار Aristauto، منصة ورشة الإصلاح التابعة لـ Remtech، مشاركتها تظهر على الخريطة التكتيكية باللون الأخضر أو البرتقالي أو الأحمر استنادًا إلى آخر فحص SageSync: رموز الأعطال، ضوء فحص المحرك، البطارية، عداد المسافات، ووقت آخر فحص — يُعاد التحقق كل دقيقة."
     ]
    ]
   },
@@ -1907,6 +2002,16 @@ export default {
       "الإعدادات ← التكاملات: اربط SMS، البريد الإلكتروني، Teams، Slack، Telegram، PagerDuty، بوابة اللاسلكي/الإرسال أو أي webhook — واختر ما يرسله كل منها",
       "الإعدادات ← الخريطة: أنواع العلامات، فئات المناطق، وطبقات الخرائط الخاصة بك (WMS / tiles)"
      ]
+    ],
+    [
+     "🚗",
+     "المركبات من Aristauto",
+     "اضغط على المركبات في الخريطة التكتيكية. تعرض كل مركبة مُشارَكة لون حالتها — أخضر سليم، برتقالي تحت المراقبة، أحمر عطل، رمادي غير معروف. اضغط على مركبة لعرض بطاقتها: رموز الأعطال، ضوء فحص المحرك، الحواسيب التي استجابت، عداد المسافات، بطارية 12 فولت وآخر فحص لها.",
+     [
+      "الخريطة التكتيكية → المركبات → اضغط على مركبة",
+      "الطبقات → المركبات لإظهارها أو إخفائها",
+      "مسؤولو الشركة: ضع على الخريطة، ثم اضغط على موضع المركبة"
+     ]
     ]
    ]
   }
@@ -1996,6 +2101,11 @@ export default {
      "🛰️",
      "डिवाइस और लाइव फ़ीड",
      "एक ही जगह दर्ज किए गए ड्रोन, कैमरे और सेंसर, अपनी लाइव स्थिति के साथ। वीडियो इनजेस्ट रोडमैप का अगला कदम है।"
+    ],
+    [
+     "🚗",
+     "वर्कशॉप से वाहन की स्थिति",
+     "Remtech के रिपेयर-शॉप प्लेटफ़ॉर्म Aristauto द्वारा साझा किए गए वाहन टैक्टिकल मैप पर अपने नवीनतम SageSync स्कैन के अनुसार हरे, नारंगी या लाल रंग में दिखते हैं: फॉल्ट कोड, चेक-इंजन लाइट, बैटरी, ओडोमीटर और अंतिम बार कब स्कैन हुआ — हर मिनट फिर से जाँचा जाता है।"
     ]
    ]
   },
@@ -2180,6 +2290,16 @@ export default {
       "सेटिंग्स → इंटीग्रेशन: अपना SMS, ईमेल, Teams, Slack, Telegram, PagerDuty, रेडियो / डिस्पैच गेटवे या कोई भी वेबहुक जोड़ें — और चुन कि हर एक क्या भेजे",
       "सेटिंग्स → मैप: तेरे मार्कर प्रकार, ज़ोन श्रेणियाँ और मैप लेयर (WMS / टाइल्स)"
      ]
+    ],
+    [
+     "🚗",
+     "Aristauto से वाहन",
+     "टैक्टिकल मैप पर Vehicles पर टैप करें। हर साझा वाहन अपना स्वास्थ्य रंग दिखाता है — हरा ठीक, नारंगी निगरानी, लाल फॉल्ट, ग्रे अज्ञात। किसी एक पर टैप करके उसका कार्ड देखें: फॉल्ट कोड, चेक-इंजन लाइट, जवाब देने वाले कंप्यूटर, ओडोमीटर, 12 V बैटरी और उसका अंतिम स्कैन।",
+     [
+      "टैक्टिकल मैप → Vehicles → किसी वाहन पर टैप करें",
+      "Layers → Vehicles उन्हें दिखाता या छिपाता है",
+      "कंपनी एडमिन: मैप पर Place पर टैप करें, फिर वहाँ टैप करें जहाँ वाहन खड़ा है"
+     ]
     ]
    ]
   }
@@ -2269,6 +2389,11 @@ export default {
      "🛰️",
      "设备与实时信息源",
      "无人机、摄像头与传感器统一注册，实时显示状态。视频接入是路线图的下一步。"
+    ],
+    [
+     "🚗",
+     "来自维修厂的车辆状况",
+     "Remtech 维修厂平台 Aristauto 选择共享的车辆会根据最新的 SageSync 扫描结果，在战术地图上显示绿色、橙色或红色：故障代码、检查发动机灯、电瓶、里程表及最近扫描时间——每分钟重新检查一次。"
     ]
    ]
   },
@@ -2453,6 +2578,16 @@ export default {
       "设置 → 集成：连接你的 SMS、邮件、Teams、Slack、Telegram、PagerDuty、无线电/调度网关或任意 webhook——并选择每项发送的内容",
       "设置 → 地图：你的标记类型、区域分类和地图图层（WMS/瓦片）"
      ]
+    ],
+    [
+     "🚗",
+     "来自 Aristauto 的车辆",
+     "点击战术地图上的车辆。每辆共享车辆都会显示其状况颜色——绿色正常、橙色留意、红色故障、灰色未知。点击某辆车可查看其详情卡：故障代码、检查发动机灯、已响应的电脑、里程表、12V 电瓶及最近一次扫描。",
+     [
+      "战术地图 → 车辆 → 点击某辆车",
+      "图层 → 车辆 可显示或隐藏它们",
+      "公司管理员：点击“放置到地图”，然后点击车辆所在位置"
+     ]
     ]
    ]
   }
@@ -2542,6 +2677,11 @@ export default {
      "🛰️",
      "デバイスとライブフィード",
      "ドローン、カメラ、センサーを一箇所に登録し、ライブ状態を確認できる。映像取り込みはロードマップの次のステップだ。"
+    ],
+    [
+     "🚗",
+     "整備工場からの車両状態",
+     "Remtechの整備工場プラットフォームAristautoが共有を選んだ車両は、最新のSageSyncスキャンに基づき、戦術マップ上に緑・オレンジ・赤で表示される：故障コード、チェックエンジンランプ、バッテリー、走行距離、最終スキャン日時 — 毎分更新。"
     ]
    ]
   },
@@ -2726,6 +2866,16 @@ export default {
       "設定 → 連携:SMS、メール、Teams、Slack、Telegram、PagerDuty、無線・指令ゲートウェイ、または任意のWebhookを接続 — それぞれの送信内容を選択",
       "設定 → マップ:マーカーの種類、ゾーンのカテゴリ、地図レイヤー(WMS/タイル)"
      ]
+    ],
+    [
+     "🚗",
+     "Aristautoからの車両",
+     "戦術マップで「車両」をタップ。共有されている各車両は状態カラーを表示する — 緑は正常、オレンジは要注意、赤は故障、グレーは不明。車両をタップするとカードが開く：故障コード、チェックエンジンランプ、応答したコンピュータ、走行距離、12Vバッテリー、最終スキャン日時。",
+     [
+      "戦術マップ → 車両 → 車両をタップ",
+      "レイヤー → 車両で表示・非表示を切り替え",
+      "企業管理者向け：マップに配置し、車両がある場所をタップ"
+     ]
     ]
    ]
   }
@@ -2815,6 +2965,11 @@ export default {
      "🛰️",
      "Mga device at live feed",
      "Mga drone, camera, at sensor na nakarehistro sa isang lugar kasama ang kanilang live status. Ang video ingest ang susunod na hakbang sa roadmap."
+    ],
+    [
+     "🚗",
+     "Kalusugan ng sasakyan mula sa shop",
+     "Ang mga sasakyang pinipiling ibahagi ng Aristauto, ang repair-shop platform ng Remtech, ay lumalabas sa tactical map nang berde, kulay-dalandan, o pula batay sa huling SageSync scan nito: fault codes, check-engine light, baterya, odometer, at kung kailan huling na-scan — sine-check ulit bawat minuto."
     ]
    ]
   },
@@ -2999,6 +3154,16 @@ export default {
       "Settings → Mga Integration: ikonekta ang iyong SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway o anumang webhook — at piliin kung ano ang ipapadala ng bawat isa",
       "Settings → Mapa: ang iyong mga uri ng marker, mga kategorya ng zone at mga map layer (WMS / tiles)"
      ]
+    ],
+    [
+     "🚗",
+     "Mga sasakyan mula sa Aristauto",
+     "I-tap ang Vehicles sa tactical map. Ipinapakita ng bawat ibinahaging sasakyan ang kulay ng kalusugan nito — berde OK, kulay-dalandan bantayan, pula may fault, kulay-abo hindi alam. I-tap ang isa para sa card nito: fault codes, check-engine light, mga computer na tumugon, odometer, 12 V na baterya, at huling scan nito.",
+     [
+      "Tactical map → Vehicles → i-tap ang isang sasakyan",
+      "Layers → Vehicles ang nagpapakita o nagtatago sa mga ito",
+      "Mga admin ng kumpanya: I-tap ang Place on the map, pagkatapos i-tap kung saan naroroon ang sasakyan"
+     ]
     ]
    ]
   }
@@ -3088,6 +3253,11 @@ export default {
      "🛰️",
      "Vifaa na mitiririko ya moja kwa moja",
      "Ndege zisizo na rubani, kamera na vitambuzi vilivyosajiliwa mahali pamoja pamoja na hali yao ya papo kwa papo. Uingizaji wa video ni hatua inayofuata kwenye ramani ya maendeleo."
+    ],
+    [
+     "🚗",
+     "Hali ya gari kutoka karakana",
+     "Magari ambayo Aristauto, jukwaa la karakana ya ukarabati la Remtech, linachagua kushiriki yanaonekana kwenye ramani ya mbinu kwa rangi ya kijani, chungwa au nyekundu kulingana na uchunguzi wake wa hivi karibuni wa SageSync: misimbo ya hitilafu, taa ya kuangalia injini, betri, odometa na muda uliopita tangu uchunguzwe — hukaguliwa upya kila dakika."
     ]
    ]
   },
@@ -3271,6 +3441,16 @@ export default {
       "Timu → Ubora wa mawasiliano: muunganisho wa kila mwanachama, moja kwa moja · Ramani ya mbinu → Ishara: historia ya mawasiliano",
       "Mipangilio → Uunganishaji: unganisha SMS yako, barua pepe, Teams, Slack, Telegram, PagerDuty, njia ya redio / ulandanishaji au webhook yoyote — na chagua kila moja inatuma nini",
       "Mipangilio → Ramani: aina zako za alama, makundi ya kanda na tabaka za ramani (WMS / tiles)"
+     ]
+    ],
+    [
+     "🚗",
+     "Magari kutoka Aristauto",
+     "Gusa Magari kwenye ramani ya mbinu. Kila gari linaloshirikishwa linaonyesha rangi ya hali yake — kijani Sawa, chungwa Angalia, nyekundu Hitilafu, kijivu Haijulikani. Gusa moja kuona kadi yake: misimbo ya hitilafu, taa ya kuangalia injini, kompyuta zilizojibu, odometa, betri ya 12 V na uchunguzi wake wa mwisho.",
+     [
+      "Ramani ya mbinu → Magari → gusa gari",
+      "Tabaka → Magari huyaonyesha au kuyaficha",
+      "Wasimamizi wa kampuni: Weka kwenye ramani, kisha gusa mahali gari lilipo"
      ]
     ]
    ]

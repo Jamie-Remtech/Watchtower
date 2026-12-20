@@ -32,6 +32,7 @@ const en = {
       ['🏢', 'Companies and mutual aid', 'Each organization runs its own private Watchtower; linked companies share their tactical picture during joint operations.'],
       ["📈","Proof, not promises","Every prediction Watchtower makes is recorded with its variables, frozen, and checked against what really happened — alongside the region's memory of fires, floods and quakes, and a live log of every action in the operation."],
       ["🛰️","Devices and live feeds","Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap."],
+      ["🚗","Vehicle health from the shop","Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute."],
     ],
   },
   how: {
@@ -78,6 +79,7 @@ const en = {
       ['🩺', 'Field log', 'Record patients by voice: "new patient", "patient 2 triage red". Entries queue offline and sync later. One tap composes a hospital handover.', ['Voice commands', 'Triage board on the map', 'AI handover for the hospital', '✏️ correct or 🗑 remove a note — the original stays in its history', '🪪 Patient file: scan the ID or health card and the form fills itself — name, allergies, blood type, medications, emergency contact', '📄 Complete handoff to print, save as PDF or send, with the ID photos']],
       ['📋', 'Protocols and the AI assistant', 'Protocols are shared checklists for situations like a fire approaching or a storm inbound. Ask the AI assistant anything about the operation — it can also start a protocol or message the team for you.', ['Run protocol from an alert', 'AI: "Start the severe weather protocol"']],
       ['🧭', 'For coordinators', 'The Team tab holds your roster, teams, invitations (QR codes) and check-in board. Settings sets alert ranges and check-in rules for your organization.', ['Invite with a QR code', 'Create teams', 'Settings → check-in thresholds', 'Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history', 'Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends', 'Settings → Map: your marker types, zone categories and map layers (WMS / tiles)']],
+      ["🚗","Vehicles from Aristauto","Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",["Tactical map → Vehicles → tap a vehicle","Layers → Vehicles shows or hides them","Company admins: Place on the map, then tap where the vehicle sits"]],
     ],
   },
 };
@@ -112,6 +114,7 @@ const fr = {
       ['🏢', 'Organisations et entraide', 'Chaque organisation a son propre Watchtower privé; les organisations liées partagent leur image tactique lors d’opérations conjointes.'],
       ["📈","Des preuves, pas des promesses","Chaque prévision de Watchtower est consignée avec ses variables, figée, puis vérifiée contre ce qui est vraiment arrivé — avec la mémoire du secteur (feux, inondations, séismes) et un journal en direct de chaque action de l’opération."],
       ["🛰️","Appareils et flux en direct","Drones, caméras et capteurs regroupés au même endroit avec leur état en direct. La réception vidéo est la prochaine étape prévue."],
+      ["🚗","La santé des véhicules, du garage","Les véhicules qu’Aristauto, la plateforme de garage de Remtech, choisit de partager apparaissent sur la carte tactique en vert, orange ou rouge selon leur dernier scan SageSync : codes de défaut, témoin moteur, batterie, odomètre et date du dernier scan — revérifiés chaque minute."],
     ],
   },
   how: {
@@ -158,6 +161,7 @@ const fr = {
       ['🩺', 'Journal terrain', 'Consigne les patients à la voix : « nouveau patient », « patient 2 triage rouge ». Les entrées attendent hors ligne et se synchronisent ensuite. Un geste rédige le transfert à l’hôpital.', ['Commandes vocales', 'Tableau de triage sur la carte', 'Transfert rédigé par l’IA', '✏️ corriger ou 🗑 retirer une note — l’original reste dans son historique', '🪪 Dossier patient : photographiez la pièce d’identité ou la carte d’assurance maladie et le formulaire se remplit — nom, allergies, groupe sanguin, médicaments, personne à joindre', '📄 Transfert complet à imprimer, enregistrer en PDF ou envoyer, avec les photos des pièces']],
       ['📋', 'Protocoles et assistant IA', 'Les protocoles sont des listes partagées pour des situations comme un feu qui approche ou un orage qui arrive. Demande n’importe quoi sur l’opération à l’assistant IA — il peut aussi lancer un protocole ou écrire à l’équipe pour toi.', ['Lancer un protocole depuis une alerte', 'IA : « Lance le protocole météo violente »']],
       ['🧭', 'Pour les coordonnateurs', 'L’onglet Équipe regroupe ta liste, tes équipes, les invitations (codes QR) et le tableau des appels de présence. Paramètres règle les distances d’alerte et les règles d’appel pour ton organisation.', ['Inviter avec un code QR', 'Créer des équipes', 'Paramètres → seuils d’appel de présence', 'Équipe → Qualité des communications : le lien de chacun, en direct · Carte tactique → Signal : historique de couverture', 'Paramètres → Intégrations : branche ton SMS, courriel, Teams, Slack, Telegram, PagerDuty, passerelle radio / de répartition ou tout webhook — et choisis ce que chacun envoie', 'Paramètres → Carte : tes types de repères, catégories de zones et couches de carte (WMS / tuiles)']],
+      ["🚗","Les véhicules d’Aristauto","Touche Véhicules sur la carte tactique. Chaque véhicule partagé montre la couleur de sa santé — vert OK, orange à surveiller, rouge défaut, gris inconnu. Touche-en un pour sa fiche : codes de défaut, témoin moteur, calculateurs qui ont répondu, odomètre, batterie 12 V et son dernier scan.",["Carte tactique → Véhicules → touche un véhicule","Couches → Véhicules les affiche ou les masque","Admins de l’entreprise : Placer sur la carte, puis touche l’endroit où il se trouve"]],
     ],
   },
 };
@@ -192,6 +196,7 @@ const es = {
       ['🏢', 'Organizaciones y ayuda mutua', 'Cada organización tiene su propio Watchtower privado; las organizaciones vinculadas comparten su imagen táctica en operaciones conjuntas.'],
       ["📈","Pruebas, no promesas","Cada pronóstico de Watchtower se registra con sus variables, se congela y se compara con lo que realmente pasó — junto con la memoria de la zona (incendios, inundaciones, sismos) y un registro en vivo de cada acción de la operación."],
       ["🛰️","Dispositivos y transmisiones","Drones, cámaras y sensores registrados en un solo lugar con su estado en vivo. La recepción de video es el siguiente paso del plan."],
+      ["🚗","El estado de los vehículos, desde el taller","Los vehículos que Aristauto, la plataforma de talleres de Remtech, decide compartir aparecen en el mapa táctico en verde, naranja o rojo según su último escaneo SageSync: códigos de falla, luz de revisar motor, batería, odómetro y fecha del último escaneo — revisados cada minuto."],
     ],
   },
   how: {
@@ -238,6 +243,7 @@ const es = {
       ['🩺', 'Bitácora de campo', 'Registra pacientes por voz: "nuevo paciente", "paciente 2 triaje rojo". Las entradas esperan sin conexión y se sincronizan después. Un toque redacta la entrega al hospital.', ['Comandos de voz', 'Tablero de triaje en el mapa', 'Entrega redactada por IA', '✏️ corregir o 🗑 quitar una nota — el original queda en su historial', '🪪 Ficha del paciente: fotografía la identificación o la tarjeta sanitaria y el formulario se llena solo — nombre, alergias, grupo sanguíneo, medicamentos, contacto de emergencia', '📄 Entrega completa para imprimir, guardar en PDF o enviar, con las fotos de los documentos']],
       ['📋', 'Protocolos y asistente IA', 'Los protocolos son listas compartidas para situaciones como un incendio que se acerca o una tormenta que llega. Pregunta lo que sea sobre la operación al asistente IA — también puede iniciar un protocolo o escribir al equipo por ti.', ['Iniciar un protocolo desde una alerta', 'IA: "Inicia el protocolo de clima severo"']],
       ['🧭', 'Para coordinadores', 'La pestaña Equipo reúne tu lista, equipos, invitaciones (códigos QR) y el tablero de pase de lista. Ajustes define las distancias de alerta y las reglas de pase de lista de tu organización.', ['Invitar con un código QR', 'Crear equipos', 'Ajustes → umbrales de pase de lista', 'Equipo → Calidad de comunicaciones: el enlace de cada uno, en vivo · Mapa táctico → Señal: historial de cobertura', 'Ajustes → Integraciones: conecta tu SMS, correo, Teams, Slack, Telegram, PagerDuty, pasarela de radio / despacho o cualquier webhook — y elige qué envía cada uno', 'Ajustes → Mapa: tus tipos de marcador, categorías de zona y capas de mapa (WMS / teselas)']],
+      ["🚗","Vehículos de Aristauto","Toca Vehículos en el mapa táctico. Cada vehículo compartido muestra el color de su estado — verde OK, naranja vigilar, rojo falla, gris desconocido. Toca uno para ver su ficha: códigos de falla, luz de revisar motor, computadoras que respondieron, odómetro, batería de 12 V y su último escaneo.",["Mapa táctico → Vehículos → toca un vehículo","Capas → Vehículos los muestra u oculta","Administradores de la empresa: Colocar en el mapa, luego toca donde está el vehículo"]],
     ],
   },
 };
@@ -248,7 +254,7 @@ export const CONTENT = { ...GENERATED, en, fr, es };
 // Language-independent ids for features.items, in order. Every app tab
 // must be covered here (scripts/check-homepage.mjs runs before each
 // build): add a feature or a tutorial step when a feature ships.
-export const FEATURE_IDS = ['world', 'sense', 'checkin', 'protocols', 'tactical', 'medical', 'forecasts', 'companies', 'record', 'devices'];
+export const FEATURE_IDS = ['world', 'sense', 'checkin', 'protocols', 'tactical', 'medical', 'forecasts', 'companies', 'record', 'devices', 'fleet'];
 export const TAB_COVERAGE = {
   world: 'feature:world', forecasts: 'feature:forecasts', tactical: 'feature:tactical', comms: 'feature:tactical',
   log: 'feature:medical', protocols: 'feature:protocols', streams: 'feature:devices', activity: 'feature:record',

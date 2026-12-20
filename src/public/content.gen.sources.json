@@ -49,6 +49,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -162,7 +165,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "de": {
   "nav|tour": "Tutorial",
@@ -214,6 +223,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -327,7 +339,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "it": {
   "nav|tour": "Tutorial",
@@ -379,6 +397,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -492,7 +513,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "uk": {
   "nav|tour": "Tutorial",
@@ -544,6 +571,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -657,7 +687,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "pl": {
   "nav|tour": "Tutorial",
@@ -709,6 +745,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -822,7 +861,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "tr": {
   "nav|tour": "Tutorial",
@@ -874,6 +919,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -987,7 +1035,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "ar": {
   "nav|tour": "Tutorial",
@@ -1039,6 +1093,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -1152,7 +1209,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "hi": {
   "nav|tour": "Tutorial",
@@ -1204,6 +1267,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -1317,7 +1383,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "zh": {
   "nav|tour": "Tutorial",
@@ -1369,6 +1441,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -1482,7 +1557,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "ja": {
   "nav|tour": "Tutorial",
@@ -1534,6 +1615,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -1647,7 +1731,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "tl": {
   "nav|tour": "Tutorial",
@@ -1699,6 +1789,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -1812,7 +1905,13 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  },
  "sw": {
   "nav|tour": "Tutorial",
@@ -1864,6 +1963,9 @@
   "features|items|9|0": "🛰️",
   "features|items|9|1": "Devices and live feeds",
   "features|items|9|2": "Drones, cameras and sensors registered in one place with their live status. Video ingest is the next step on the roadmap.",
+  "features|items|10|0": "🚗",
+  "features|items|10|1": "Vehicle health from the shop",
+  "features|items|10|2": "Vehicles that Aristauto, Remtech’s repair-shop platform, chooses to share appear on the tactical map in green, orange or red from their latest SageSync scan: fault codes, check-engine light, battery, odometer and when they were last scanned — checked again every minute.",
   "how|title": "How it helps — a real example",
   "how|steps|0|0": "08:40",
   "how|steps|0|1": "A violent storm cell builds over a crew. The area forecast still says 0 mm.",
@@ -1977,6 +2079,12 @@
   "tour|steps|9|3|2": "Settings → check-in thresholds",
   "tour|steps|9|3|3": "Team → Comms quality: every member’s link, live · Tactical map → Signal: coverage history",
   "tour|steps|9|3|4": "Settings → Integrations: connect your SMS, email, Teams, Slack, Telegram, PagerDuty, radio / dispatch gateway or any webhook — and choose what each one sends",
-  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)"
+  "tour|steps|9|3|5": "Settings → Map: your marker types, zone categories and map layers (WMS / tiles)",
+  "tour|steps|10|0": "🚗",
+  "tour|steps|10|1": "Vehicles from Aristauto",
+  "tour|steps|10|2": "Tap Vehicles on the tactical map. Each shared vehicle shows its health colour — green OK, orange watch, red fault, grey unknown. Tap one for its card: fault codes, check-engine light, computers that answered, odometer, 12 V battery and its last scan.",
+  "tour|steps|10|3|0": "Tactical map → Vehicles → tap a vehicle",
+  "tour|steps|10|3|1": "Layers → Vehicles shows or hides them",
+  "tour|steps|10|3|2": "Company admins: Place on the map, then tap where the vehicle sits"
  }
 }
