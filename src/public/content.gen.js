@@ -89,7 +89,7 @@ export default {
     [
      "🚗",
      "Saúde do veículo vindo da oficina",
-     "Os veículos que a Aristauto, a plataforma de oficinas da Remtech, opta por compartilhar aparecem no mapa tático em verde, laranja ou vermelho com base na última varredura SageSync: códigos de falha, luz de checar motor, bateria, odômetro e quando foram verificados pela última vez — atualizado a cada minuto."
+     "Os veículos que a Aristauto, a plataforma de oficinas da Remtech, compartilha com uma empresa aparecem no mapa tático dessa empresa em verde, laranja ou vermelho com base na última varredura SageSync: códigos de falha, luz de injeção, bateria, hodômetro e quando foram verificados pela última vez — atualizado a cada minuto."
     ]
    ]
   },
@@ -278,7 +278,7 @@ export default {
     [
      "🚗",
      "Veículos da Aristauto",
-     "Toque em Veículos no mapa tático. Cada veículo compartilhado mostra sua cor de saúde — verde OK, laranja atenção, vermelho falha, cinza desconhecido. Toque em um para ver o cartão: códigos de falha, luz de checar motor, computadores que responderam, odômetro, bateria de 12 V e sua última varredura.",
+     "Se a Aristauto compartilhar veículos com sua empresa, toque em Veículos no mapa tático. Cada um mostra sua cor de saúde — verde OK, laranja atenção, vermelho falha, cinza desconhecido. Toque em um para ver o cartão: códigos de falha, luz de injeção, computadores que responderam, hodômetro, bateria de 12 V e a última varredura.",
      [
       "Mapa tático → Veículos → toque em um veículo",
       "Camadas → Veículos exibe ou oculta eles",
@@ -377,7 +377,7 @@ export default {
     [
      "🚗",
      "Fahrzeugzustand aus der Werkstatt",
-     "Fahrzeuge, die Aristauto, die Werkstattplattform von Remtech, zum Teilen freigibt, erscheinen auf der taktischen Karte grün, orange oder rot – basierend auf ihrem letzten SageSync-Scan: Fehlercodes, Motorkontrollleuchte, Batterie, Kilometerstand und Zeitpunkt des letzten Scans – jede Minute erneut geprüft."
+     "Fahrzeuge, die Aristauto, die Werkstattplattform von Remtech, mit einem Unternehmen teilt, erscheinen auf der taktischen Karte dieses Unternehmens grün, orange oder rot entsprechend ihrem letzten SageSync-Scan: Fehlercodes, Motorkontrollleuchte, Batterie, Kilometerstand und Zeitpunkt des letzten Scans – jede Minute erneut geprüft."
     ]
    ]
   },
@@ -566,7 +566,7 @@ export default {
     [
      "🚗",
      "Fahrzeuge von Aristauto",
-     "Tippe auf Fahrzeuge auf der taktischen Karte. Jedes geteilte Fahrzeug zeigt seine Zustandsfarbe – grün OK, orange beobachten, rot Fehler, grau unbekannt. Tippe auf eines für die Karte: Fehlercodes, Motorkontrollleuchte, antwortende Steuergeräte, Kilometerstand, 12-V-Batterie und letzter Scan.",
+     "Wenn Aristauto Fahrzeuge mit deinem Unternehmen teilt, tippe auf der taktischen Karte auf Fahrzeuge. Jedes zeigt seine Zustandsfarbe – grün OK, orange Beobachten, rot Störung, grau unbekannt. Tippe auf eines für die Detailkarte: Fehlercodes, Motorkontrollleuchte, antwortende Steuergeräte, Kilometerstand, 12-V-Batterie und letzter Scan.",
      [
       "Taktische Karte → Fahrzeuge → Fahrzeug antippen",
       "Ebenen → Fahrzeuge zeigt oder blendet sie aus",
@@ -665,7 +665,7 @@ export default {
     [
      "🚗",
      "Stato dei veicoli dall'officina",
-     "I veicoli che Aristauto, la piattaforma per officine di Remtech, sceglie di condividere appaiono sulla mappa tattica in verde, arancione o rosso in base all'ultima scansione SageSync: codici di errore, spia motore, batteria, contachilometri e data dell'ultima scansione — verificati di nuovo ogni minuto."
+     "I veicoli che Aristauto, la piattaforma per officine di Remtech, condivide con un'azienda compaiono sulla mappa tattica di quell'azienda in verde, arancione o rosso in base alla loro ultima scansione SageSync: codici di errore, spia check-engine, batteria, contachilometri e data dell'ultima scansione — controllati di nuovo ogni minuto."
     ]
    ]
   },
@@ -854,7 +854,7 @@ export default {
     [
      "🚗",
      "Veicoli da Aristauto",
-     "Tocca Veicoli sulla mappa tattica. Ogni veicolo condiviso mostra il colore del suo stato — verde OK, arancione da monitorare, rosso guasto, grigio sconosciuto. Tocca un veicolo per la sua scheda: codici di errore, spia motore, centraline che hanno risposto, contachilometri, batteria 12 V e ultima scansione.",
+     "Se Aristauto condivide veicoli con la tua azienda, tocca Veicoli sulla mappa tattica. Ciascuno mostra il proprio colore di stato — verde OK, arancione attenzione, rosso guasto, grigio sconosciuto. Tocca un veicolo per la sua scheda: codici di errore, spia check-engine, centraline che hanno risposto, contachilometri, batteria a 12 V e data dell'ultima scansione.",
      [
       "Mappa tattica → Veicoli → tocca un veicolo",
       "Livelli → Veicoli li mostra o nasconde",
@@ -953,7 +953,7 @@ export default {
     [
      "🚗",
      "Технічний стан автомобіля з СТО",
-     "Автомобілі, якими ділиться Aristauto, платформа автосервісу Remtech, відображаються на тактичній карті зеленим, оранжевим або червоним кольором за останнім скануванням SageSync: коди несправностей, індикатор перевірки двигуна, акумулятор, одометр і час останнього сканування — оновлюється щохвилини."
+     "Транспортні засоби, якими Aristauto, платформа автосервісу Remtech, ділиться з компанією, з'являються на тактичній карті цієї компанії зеленим, оранжевим або червоним кольором за даними останнього сканування SageSync: коди несправностей, індикатор перевірки двигуна, акумулятор, одометр і час останнього сканування — перевіряється щохвилини."
     ]
    ]
   },
@@ -1142,7 +1142,7 @@ export default {
     [
      "🚗",
      "Автомобілі від Aristauto",
-     "Натисни «Транспорт» на тактичній карті. Кожен автомобіль, яким поділилися, показує колір стану — зелений ОК, оранжевий увага, червоний несправність, сірий невідомо. Натисни на автомобіль, щоб побачити картку: коди несправностей, індикатор перевірки двигуна, блоки керування, що відповіли, одометр, акумулятор 12 В і час останнього сканування.",
+     "Якщо Aristauto ділиться транспортними засобами з твоєю компанією, натисни «Транспортні засоби» на тактичній карті. Кожен показує колір стану — зелений OK, оранжевий увага, червоний несправність, сірий невідомо. Натисни на нього, щоб відкрити картку: коди несправностей, індикатор перевірки двигуна, комп'ютери, що відповіли, одометр, акумулятор 12 В та час останнього сканування.",
      [
       "Тактична карта → Транспорт → натисни на автомобіль",
       "Шари → Транспорт показує або приховує їх",
@@ -1241,7 +1241,7 @@ export default {
     [
      "🚗",
      "Stan techniczny pojazdu z warsztatu",
-     "Pojazdy, które Aristauto, platforma warsztatowa Remtech, udostępnia, pojawiają się na mapie taktycznej w kolorze zielonym, pomarańczowym lub czerwonym na podstawie ostatniego skanu SageSync: kody usterek, kontrolka silnika, akumulator, przebieg i czas ostatniego skanowania — sprawdzane ponownie co minutę."
+     "Pojazdy, które Aristauto, platforma warsztatowa firmy Remtech, udostępnia danej firmie, pojawiają się na jej mapie taktycznej w kolorze zielonym, pomarańczowym lub czerwonym na podstawie ostatniego skanu SageSync: kody usterek, kontrolka silnika, akumulator, przebieg oraz czas ostatniego skanowania — sprawdzane ponownie co minutę."
     ]
    ]
   },
@@ -1430,7 +1430,7 @@ export default {
     [
      "🚗",
      "Pojazdy z Aristauto",
-     "Dotknij Pojazdy na mapie taktycznej. Każdy udostępniony pojazd pokazuje kolor stanu — zielony OK, pomarańczowy uwaga, czerwony usterka, szary nieznany. Dotknij pojazd, aby zobaczyć jego kartę: kody usterek, kontrolkę silnika, komputery, które odpowiedziały, przebieg, akumulator 12 V i czas ostatniego skanu.",
+     "Jeśli Aristauto udostępnia pojazdy twojej firmie, dotknij „Pojazdy” na mapie taktycznej. Każdy z nich pokazuje kolor stanu — zielony: OK, pomarańczowy: uwaga, czerwony: usterka, szary: nieznany. Dotknij pojazdu, aby zobaczyć jego kartę: kody usterek, kontrolka silnika, komputery, które odpowiedziały, przebieg, akumulator 12 V oraz czas ostatniego skanowania.",
      [
       "Mapa taktyczna → Pojazdy → dotknij pojazdu",
       "Warstwy → Pojazdy pokazuje lub ukrywa je",
@@ -1529,7 +1529,7 @@ export default {
     [
      "🚗",
      "Yetkili serviste araç sağlık durumu",
-     "Remtech'in yetkili servis platformu Aristauto'nun paylaşmayı tercih ettiği araçlar, taktik haritada en son SageSync taramasına göre yeşil, turuncu veya kırmızı renkte görünür: arıza kodları, motor arıza lambası, akü, kilometre sayacı ve son tarama zamanı — her dakika yeniden kontrol edilir."
+     "Remtech'in tarım onarım atölyesi platformu Aristauto'nun bir şirketle paylaştığı araçlar, o şirketin taktik haritasında en son SageSync taramasına göre yeşil, turuncu veya kırmızı renkte görünür: arıza kodları, motor kontrol lambası, akü, kilometre sayacı ve en son ne zaman tarandıkları — her dakika yeniden kontrol edilir."
     ]
    ]
   },
@@ -1718,7 +1718,7 @@ export default {
     [
      "🚗",
      "Aristauto'dan araçlar",
-     "Taktik haritada Araçlar'a dokun. Her paylaşılan araç sağlık rengini gösterir — yeşil tamam, turuncu dikkat, kırmızı arıza, gri bilinmiyor. Kartı için birine dokun: arıza kodları, motor arıza lambası, yanıt veren bilgisayarlar, kilometre sayacı, 12 V akü ve son taraması.",
+     "Aristauto şirketinle araç paylaşıyorsa, taktik haritada Araçlar'a dokun. Her biri sağlık rengini gösterir — yeşil iyi, turuncu izlemede, kırmızı arızalı, gri bilinmiyor. Kartı görmek için birine dokun: arıza kodları, motor kontrol lambası, yanıt veren bilgisayarlar, kilometre sayacı, 12 V akü ve son tarama zamanı.",
      [
       "Taktik harita → Araçlar → bir araca dokun",
       "Katmanlar → Araçlar onları gösterir veya gizler",
@@ -1817,7 +1817,7 @@ export default {
     [
      "🚗",
      "حالة المركبة من الورشة",
-     "المركبات التي تختار Aristauto، منصة ورشة الإصلاح التابعة لـ Remtech، مشاركتها تظهر على الخريطة التكتيكية باللون الأخضر أو البرتقالي أو الأحمر استنادًا إلى آخر فحص SageSync: رموز الأعطال، ضوء فحص المحرك، البطارية، عداد المسافات، ووقت آخر فحص — يُعاد التحقق كل دقيقة."
+     "تظهر المركبات التي تشاركها Aristauto، منصة ورشة الإصلاح التابعة لـ Remtech، مع إحدى الشركات على الخريطة التكتيكية لتلك الشركة باللون الأخضر أو البرتقالي أو الأحمر استنادًا إلى آخر فحص SageSync: رموز الأعطال، ضوء فحص المحرك، البطارية، عداد المسافات، وموعد آخر فحص — ويُعاد التحقق كل دقيقة."
     ]
    ]
   },
@@ -2006,7 +2006,7 @@ export default {
     [
      "🚗",
      "المركبات من Aristauto",
-     "اضغط على المركبات في الخريطة التكتيكية. تعرض كل مركبة مُشارَكة لون حالتها — أخضر سليم، برتقالي تحت المراقبة، أحمر عطل، رمادي غير معروف. اضغط على مركبة لعرض بطاقتها: رموز الأعطال، ضوء فحص المحرك، الحواسيب التي استجابت، عداد المسافات، بطارية 12 فولت وآخر فحص لها.",
+     "إذا كانت Aristauto تشارك المركبات مع شركتك، اضغط على المركبات في الخريطة التكتيكية. تُظهر كل مركبة لون حالتها — أخضر سليم، برتقالي تحت المراقبة، أحمر عطل، رمادي غير معروف. اضغط على مركبة لعرض بطاقتها: رموز الأعطال، ضوء فحص المحرك، الحواسيب التي استجابت، عداد المسافات، بطارية 12 فولت، وآخر فحص لها.",
      [
       "الخريطة التكتيكية → المركبات → اضغط على مركبة",
       "الطبقات → المركبات لإظهارها أو إخفائها",
@@ -2105,7 +2105,7 @@ export default {
     [
      "🚗",
      "वर्कशॉप से वाहन की स्थिति",
-     "Remtech के रिपेयर-शॉप प्लेटफ़ॉर्म Aristauto द्वारा साझा किए गए वाहन टैक्टिकल मैप पर अपने नवीनतम SageSync स्कैन के अनुसार हरे, नारंगी या लाल रंग में दिखते हैं: फॉल्ट कोड, चेक-इंजन लाइट, बैटरी, ओडोमीटर और अंतिम बार कब स्कैन हुआ — हर मिनट फिर से जाँचा जाता है।"
+     "Aristauto, जो Remtech का रिपेयर-शॉप प्लेटफ़ॉर्म है, जो वाहन किसी कंपनी के साथ साझा करता है, वे उस कंपनी के टैक्टिकल मैप पर अपने नवीनतम SageSync स्कैन के अनुसार हरे, नारंगी या लाल रंग में दिखते हैं: फॉल्ट कोड, चेक-इंजन लाइट, बैटरी, ओडोमीटर और आख़िरी बार कब स्कैन हुआ था — हर मिनट फिर से जांचा जाता है।"
     ]
    ]
   },
@@ -2294,7 +2294,7 @@ export default {
     [
      "🚗",
      "Aristauto से वाहन",
-     "टैक्टिकल मैप पर Vehicles पर टैप करें। हर साझा वाहन अपना स्वास्थ्य रंग दिखाता है — हरा ठीक, नारंगी निगरानी, लाल फॉल्ट, ग्रे अज्ञात। किसी एक पर टैप करके उसका कार्ड देखें: फॉल्ट कोड, चेक-इंजन लाइट, जवाब देने वाले कंप्यूटर, ओडोमीटर, 12 V बैटरी और उसका अंतिम स्कैन।",
+     "अगर Aristauto आपकी कंपनी के साथ वाहन साझा करता है, तो टैक्टिकल मैप पर वाहन पर टैप करें। हर वाहन अपना स्वास्थ्य रंग दिखाता है — हरा ठीक, नारंगी नज़र रखें, लाल खराबी, धूसर अज्ञात। कार्ड देखने के लिए किसी एक पर टैप करें: फॉल्ट कोड, चेक-इंजन लाइट, जवाब देने वाले कंप्यूटर, ओडोमीटर, 12 V बैटरी और इसका आख़िरी स्कैन।",
      [
       "टैक्टिकल मैप → Vehicles → किसी वाहन पर टैप करें",
       "Layers → Vehicles उन्हें दिखाता या छिपाता है",
@@ -2393,7 +2393,7 @@ export default {
     [
      "🚗",
      "来自维修厂的车辆状况",
-     "Remtech 维修厂平台 Aristauto 选择共享的车辆会根据最新的 SageSync 扫描结果，在战术地图上显示绿色、橙色或红色：故障代码、检查发动机灯、电瓶、里程表及最近扫描时间——每分钟重新检查一次。"
+     "Aristauto(Remtech的维修厂平台)与公司共享的车辆,会根据其最新的SageSync扫描结果,以绿色、橙色或红色显示在该公司的战术地图上:故障代码、检查引擎灯、电瓶、里程表以及最后扫描时间——每分钟都会重新检查。"
     ]
    ]
   },
@@ -2582,7 +2582,7 @@ export default {
     [
      "🚗",
      "来自 Aristauto 的车辆",
-     "点击战术地图上的车辆。每辆共享车辆都会显示其状况颜色——绿色正常、橙色留意、红色故障、灰色未知。点击某辆车可查看其详情卡：故障代码、检查发动机灯、已响应的电脑、里程表、12V 电瓶及最近一次扫描。",
+     "如果Aristauto与你的公司共享车辆,请在战术地图上点击“车辆”。每辆车都会显示其健康状态颜色——绿色表示正常,橙色表示需关注,红色表示故障,灰色表示未知。点击某辆车可查看其详情卡:故障代码、检查引擎灯、响应的电脑模块、里程表、12V电瓶及其最后扫描时间。",
      [
       "战术地图 → 车辆 → 点击某辆车",
       "图层 → 车辆 可显示或隐藏它们",
@@ -2681,7 +2681,7 @@ export default {
     [
      "🚗",
      "整備工場からの車両状態",
-     "Remtechの整備工場プラットフォームAristautoが共有を選んだ車両は、最新のSageSyncスキャンに基づき、戦術マップ上に緑・オレンジ・赤で表示される：故障コード、チェックエンジンランプ、バッテリー、走行距離、最終スキャン日時 — 毎分更新。"
+     "Remtechの修理工場向けプラットフォームであるAristautoが企業と共有する車両は、最新のSageSyncスキャンに基づいて、その企業の戦術マップ上に緑・オレンジ・赤で表示されます:故障コード、チェックエンジンランプ、バッテリー、走行距離、最終スキャン日時 — 1分ごとに再確認されます。"
     ]
    ]
   },
@@ -2870,7 +2870,7 @@ export default {
     [
      "🚗",
      "Aristautoからの車両",
-     "戦術マップで「車両」をタップ。共有されている各車両は状態カラーを表示する — 緑は正常、オレンジは要注意、赤は故障、グレーは不明。車両をタップするとカードが開く：故障コード、チェックエンジンランプ、応答したコンピュータ、走行距離、12Vバッテリー、最終スキャン日時。",
+     "Aristautoがあなたの会社と車両を共有している場合は、戦術マップで「車両」をタップしてください。各車両は状態の色で表示されます — 緑は正常、オレンジは注意、赤は故障、グレーは不明です。タップするとカードが表示されます:故障コード、チェックエンジンランプ、応答したコンピューター、走行距離、12 Vバッテリー、最終スキャン。",
      [
       "戦術マップ → 車両 → 車両をタップ",
       "レイヤー → 車両で表示・非表示を切り替え",
@@ -2969,7 +2969,7 @@ export default {
     [
      "🚗",
      "Kalusugan ng sasakyan mula sa shop",
-     "Ang mga sasakyang pinipiling ibahagi ng Aristauto, ang repair-shop platform ng Remtech, ay lumalabas sa tactical map nang berde, kulay-dalandan, o pula batay sa huling SageSync scan nito: fault codes, check-engine light, baterya, odometer, at kung kailan huling na-scan — sine-check ulit bawat minuto."
+     "Ang mga sasakyang ibinabahagi ng Aristauto, ang repair-shop platform ng Remtech, sa isang kumpanya ay lumalabas sa tactical map ng kumpanyang iyon bilang berde, orange, o pula batay sa pinakabagong SageSync scan nito: fault codes, check-engine light, baterya, odometer, at kung kailan huling na-scan — sinusuri ulit bawat minuto."
     ]
    ]
   },
@@ -3158,7 +3158,7 @@ export default {
     [
      "🚗",
      "Mga sasakyan mula sa Aristauto",
-     "I-tap ang Vehicles sa tactical map. Ipinapakita ng bawat ibinahaging sasakyan ang kulay ng kalusugan nito — berde OK, kulay-dalandan bantayan, pula may fault, kulay-abo hindi alam. I-tap ang isa para sa card nito: fault codes, check-engine light, mga computer na tumugon, odometer, 12 V na baterya, at huling scan nito.",
+     "Kung ibinabahagi ng Aristauto ang mga sasakyan sa iyong kumpanya, i-tap ang Vehicles sa tactical map. Ipinapakita ng bawat isa ang kulay ng kalusugan nito — berde OK, orange bantayan, pula may fault, abo-abo hindi alam. I-tap ang isa para sa card nito: fault codes, check-engine light, mga computer na tumugon, odometer, 12 V na baterya, at ang huli nitong scan.",
      [
       "Tactical map → Vehicles → i-tap ang isang sasakyan",
       "Layers → Vehicles ang nagpapakita o nagtatago sa mga ito",
@@ -3257,7 +3257,7 @@ export default {
     [
      "🚗",
      "Hali ya gari kutoka karakana",
-     "Magari ambayo Aristauto, jukwaa la karakana ya ukarabati la Remtech, linachagua kushiriki yanaonekana kwenye ramani ya mbinu kwa rangi ya kijani, chungwa au nyekundu kulingana na uchunguzi wake wa hivi karibuni wa SageSync: misimbo ya hitilafu, taa ya kuangalia injini, betri, odometa na muda uliopita tangu uchunguzwe — hukaguliwa upya kila dakika."
+     "Magari ambayo Aristauto, jukwaa la karakana za ukarabati la Remtech, linashiriki na kampuni huonekana kwenye ramani ya kiutendaji ya kampuni hiyo kwa rangi ya kijani, chungwa au nyekundu kutoka uchunguzi wake wa hivi karibuni wa SageSync: misimbo ya hitilafu, taa ya kuangalia injini, betri, odometa na muda uchunguzi wa mwisho ulifanyika — hukaguliwa tena kila dakika."
     ]
    ]
   },
@@ -3446,7 +3446,7 @@ export default {
     [
      "🚗",
      "Magari kutoka Aristauto",
-     "Gusa Magari kwenye ramani ya mbinu. Kila gari linaloshirikishwa linaonyesha rangi ya hali yake — kijani Sawa, chungwa Angalia, nyekundu Hitilafu, kijivu Haijulikani. Gusa moja kuona kadi yake: misimbo ya hitilafu, taa ya kuangalia injini, kompyuta zilizojibu, odometa, betri ya 12 V na uchunguzi wake wa mwisho.",
+     "Kama Aristauto inashiriki magari na kampuni yako, gusa Magari kwenye ramani ya kiutendaji. Kila moja huonyesha rangi yake ya hali — kijani sawa, chungwa angalia, nyekundu hitilafu, kijivu haijulikani. Gusa moja kuona kadi yake: misimbo ya hitilafu, taa ya kuangalia injini, kompyuta zilizojibu, odometa, betri ya 12 V na uchunguzi wake wa mwisho.",
      [
       "Ramani ya mbinu → Magari → gusa gari",
       "Tabaka → Magari huyaonyesha au kuyaficha",
