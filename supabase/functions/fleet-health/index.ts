@@ -5,9 +5,12 @@
 // - Signed-in Watchtower members only.
 // - The feed key stays here: Supabase secret FLEET_FEED_KEY.
 // - Browsers only ever get the short VIN (first 5 … last 5), never the full VIN.
-// - Company admins (and platform staff viewing a company) get every shared
-//   vehicle, so they can place them; other members get only the vehicles
-//   their company has placed on the map (fleet_vehicles, migration 0043).
+// - Only ONE company sees these vehicles: Remtech's, pinned by its id in the
+//   Supabase secret FLEET_FEED_ORG_ID (an id, so renaming a company changes
+//   nothing). Every member of that company gets every shared vehicle; its
+//   company admins (and platform staff viewing it) also place them
+//   (fleet_vehicles, migration 0043). Every other company gets an empty list,
+//   admins included. If the secret is missing, nobody gets any vehicle.
 // - The feed is cached for 60 s.
 // POST {} → { at, vehicles: [...], can_place }
 // ============================================================
@@ -106,16 +109,17 @@ Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
   const me = await member(req);
   if (!me) return json({ error: 'not_allowed' }, 401);
+  // Not the company the vehicles are shared with (or no company pinned yet):
+  // an empty list, and nothing to place.
+  const sharedWith = (Deno.env.get('FLEET_FEED_ORG_ID') ?? '').trim().toLowerCase();
+  if (!sharedWith || me.org.toLowerCase() !== sharedWith) {
+    return json({ at: new Date().toISOString(), vehicles: [], can_place: false });
+  }
   const key = Deno.env.get('FLEET_FEED_KEY') ?? '';
   if (key.length < 24) return json({ error: 'not_configured', can_place: me.canPlace }, 503);
   try {
     const body = await feed(key);
-    let vehicles = body.vehicles;
-    if (!me.canPlace) {
-      const placed = new Set((await q(`fleet_vehicles?org_id=eq.${encodeURIComponent(me.org)}&select=vin_short`)).map(r => r.vin_short));
-      vehicles = vehicles.filter(v => placed.has(v.vin_short));
-    }
-    return json({ at: body.at, vehicles, can_place: me.canPlace });
+    return json({ at: body.at, vehicles: body.vehicles, can_place: me.canPlace });
   } catch (e) {
     return json({ error: 'feed_unavailable', message: String((e as Error)?.message ?? e).slice(0, 120), can_place: me.canPlace }, 502);
   }
