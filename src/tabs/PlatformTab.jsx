@@ -1,10 +1,11 @@
 import { useState, useEffect, useCallback } from 'react';
 import {
   Building2, Plus, Loader2, X, Check, ChevronDown, ChevronRight, UserPlus,
-  Link2, Receipt, Users, ArrowRightLeft, QrCode, Copy, Inbox,
+  Link2, Receipt, Users, ArrowRightLeft, QrCode, Copy, Inbox, Home, Eye, LogIn,
 } from 'lucide-react';
 import QRCode from 'qrcode';
 import { supabase } from '../lib/supabase';
+import { switchCompany } from '../lib/org';
 import { useAuth } from '../auth/AuthContext';
 import { ROLES, ROLE_LABELS } from '../auth/roles';
 import { logEvent } from '../lib/eventLog';
@@ -48,6 +49,7 @@ export const PlatformTab = () => {
   const [openOrg, setOpenOrg] = useState(null);
   const [error, setError] = useState(null);
   const [busy, setBusy] = useState(false);
+  const [entering, setEntering] = useState(null);
 
   const [newCompany, setNewCompany] = useState('');
   const [freshInvite, setFreshInvite] = useState(null); // {org, code}
@@ -175,6 +177,13 @@ export const PlatformTab = () => {
     if (err) setError(err.message); else await refresh();
   };
 
+  // Open a company: the whole app switches to it, as its admin sees it (0040)
+  const enter = async (id) => {
+    setEntering(id ?? 'home');
+    setError(null);
+    try { await switchCompany(id); } catch (e) { setError(e.message); setEntering(null); }
+  };
+
   const toggleLink = async (link) => {
     const status = link.status === 'active' ? 'suspended' : 'active';
     const { error: err } = await supabase.from('org_links').update({ status }).eq('id', link.id);
@@ -215,15 +224,28 @@ export const PlatformTab = () => {
           const pendingInv = invites.filter(i => i.org_id === org.id);
           const unpaid = orgInvoices.filter(i => i.status === 'sent').reduce((a, i) => a + i.amount_cents, 0);
           const open = openOrg === org.id;
+          const home = org.id === (profile?.home_org_id ?? profile?.org_id);
+          const viewingHere = org.id === profile?.org_id;
           return (
-            <div key={org.id} className="bg-slate-900/50 border border-slate-800 rounded-xl">
-              <button onClick={() => setOpenOrg(open ? null : org.id)} className="w-full flex items-center gap-2.5 px-3 py-3 text-left">
-                {open ? <ChevronDown className="w-4 h-4 text-slate-500" /> : <ChevronRight className="w-4 h-4 text-slate-500" />}
-                <Building2 className="w-4 h-4 text-purple-400" />
-                <span className="text-sm font-bold text-white flex-1 truncate">{org.name}</span>
-                <span className="text-[10px] text-slate-500 flex items-center gap-1"><Users className="w-3 h-3" />{members.length}</span>
-                {unpaid > 0 && <span className="text-[10px] text-yellow-300">{t('admin.due', { amount: money(unpaid, 'CAD') })}</span>}
-              </button>
+            <div key={org.id} className={`bg-slate-900/50 border rounded-xl ${viewingHere ? 'border-purple-500/60' : 'border-slate-800'}`}>
+              <div className="flex items-center gap-2 pr-2">
+                <button onClick={() => setOpenOrg(open ? null : org.id)} className="flex-1 min-w-0 flex items-center gap-2.5 px-3 py-3 text-left">
+                  {open ? <ChevronDown className="w-4 h-4 text-slate-500" /> : <ChevronRight className="w-4 h-4 text-slate-500" />}
+                  {home ? <Home className="w-4 h-4 text-blue-400" /> : <Building2 className="w-4 h-4 text-purple-400" />}
+                  <span className="text-sm font-bold text-white flex-1 truncate">{org.name}</span>
+                  <span className="text-[10px] text-slate-500 flex items-center gap-1"><Users className="w-3 h-3" />{members.length}</span>
+                  {unpaid > 0 && <span className="text-[10px] text-yellow-300">{t('admin.due', { amount: money(unpaid, 'CAD') })}</span>}
+                </button>
+                {viewingHere
+                  ? <span className="text-[10px] px-2 py-1 rounded-lg bg-purple-600/25 text-purple-200 border border-purple-500/50 flex items-center gap-1"><Eye className="w-3 h-3" />{profile?.viewing ? t('sw.here') : t('admin.youAreHere')}</span>
+                  : (
+                    <button onClick={() => enter(home ? null : org.id)} disabled={!!entering} title={t('admin.openTitle', { org: org.name })}
+                      className="px-2.5 py-1.5 rounded-lg bg-purple-500 hover:bg-purple-600 text-white text-[11px] font-semibold flex items-center gap-1 disabled:opacity-50 shrink-0">
+                      {entering === (home ? 'home' : org.id) ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <LogIn className="w-3.5 h-3.5" />}
+                      {home ? t('admin.openHome') : t('admin.open')}
+                    </button>
+                  )}
+              </div>
 
               {open && (
                 <div className="px-4 pb-4 space-y-3">
