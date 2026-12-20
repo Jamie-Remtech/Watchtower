@@ -22,7 +22,7 @@ create table if not exists public.fleet_vehicles (
 
 alter table public.fleet_vehicles enable row level security;
 
--- Members read their company's vehicles; company admins (and platform
+-- Members read their company vehicles; company admins (and platform
 -- staff viewing that company) place, move and remove them.
 drop policy if exists fleet_vehicles_read on public.fleet_vehicles;
 create policy fleet_vehicles_read on public.fleet_vehicles
